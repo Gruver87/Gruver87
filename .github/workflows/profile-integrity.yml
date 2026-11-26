@@ -1,0 +1,46 @@
+name: Profile Integrity
+
+on:
+  push:
+    branches: [main, master]
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-profile:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify README assets and brand hygiene
+        run: |
+          python3 - <<'PY'
+          import re
+          import sys
+          from pathlib import Path
+
+          readme = Path("README.md").read_text(encoding="utf-8")
+
+          # 1. Verify all referenced local assets exist
+          refs = sorted(set(re.findall(r'assets/[A-Za-z0-9._-]+\.(?:png|jpg|webp|svg|gif)', readme)))
+          missing = [r for r in refs if not Path(r).is_file()]
+          if missing:
+              print(f"ERROR: Missing profile assets: {missing}", file=sys.stderr)
+              sys.exit(1)
+          print(f"OK: All {len(refs)} referenced assets exist on disk.")
+
+          # 2. Verify no legacy forbidden repo URLs
+          forbidden = [
+              "Gruver87/experimental",
+              "Gruver87/Absolute_Blockchain_Ultimate_Hybrid",
+          ]
+          found_legacy = [u for u in forbidden if u in readme]
+          if found_legacy:
+              print(f"ERROR: Forbidden legacy URLs in README.md: {found_legacy}", file=sys.stderr)
+              sys.exit(1)
+          print("OK: Brand & canonical repo URLs verified.")
+          PY

@@ -1,146 +1,236 @@
-# Uladzimir Dabranski (D.U.P.) · DUP Labs
+<div align="center">
 
-**Industrial fail-closed systems** for Agent Skills / MCP trust, market ops, and hybrid L1 R&D.  
-Claims need packs on disk. No silent green. **Not financial advice.** Not a launched public mainnet.
+<a href="https://github.com/Gruver87">
+  <img src="assets/hero-dup-labs.png" alt="DUP Labs — Uladzimir Dabranski" width="100%" />
+</a>
 
----
+<br />
 
-## Простыми словами (для любого человека)
+[![Fail-closed](https://img.shields.io/badge/policy-fail--closed-e11d48?style=for-the-badge)](https://github.com/Gruver87/dup-policy-gate)
+[![Claims need packs](https://img.shields.io/badge/claims-need%20packs%20on%20disk-38bdf8?style=for-the-badge)](https://github.com/Gruver87/dup-evidence-graph)
+[![Futures auto](https://img.shields.io/badge/futures%20auto-refused-f43f5e?style=for-the-badge)](https://github.com/Gruver87/dup-policy-gate)
+[![Not financial advice](https://img.shields.io/badge/not-financial%20advice-475569?style=for-the-badge)](#honesty)
 
-Здесь не «волшебный бот, который печатает деньги». Это набор **открытых программ** с жёсткими правилами:
+**Not financial advice · Not a launched public mainnet · No silent green**
 
-| Если вы хотите… | Откройте этот репозиторий | Что получите за 5–15 минут |
-|-----------------|---------------------------|----------------------------|
-| Просто посмотреть экосистему | Этот профиль | Карту «что зачем» |
-| Один клик собрать стек skills/MCP | [`dup-lab`](https://github.com/Gruver87/dup-lab) | Локальный стенд без ключей биржи |
-| Смотреть рынок (спот / мемы / листинги) | [`dup-market-radar`](https://github.com/Gruver87/dup-market-radar) | Дашборд на `http://127.0.0.1:8787/` |
-| Автопокупку спота (осторожно!) | тот же Radar + [`START_HERE`](https://github.com/Gruver87/dup-market-radar/blob/main/docs/START_HERE.md) | Opt-in, по умолчанию **выключено** |
-| Понять, почему бот **не покупает** | [`absolute-trading-bot-final`](https://github.com/Gruver87/absolute-trading-bot-final) | Исследование; входы выключены |
-| Проверку «можно ли доверять skill/MCP» | [`dup-skill-trust-plane`](https://github.com/Gruver87/dup-skill-trust-plane) | Карточки доверия + демо без ключей |
-
-**Деньги на бирже:** только если вы сами положили API-ключи и явно включили торговлю. Ошибка или сбой — риск ваш. Фьючерсы ботами из этого стека **автоматом не торгуются**.
-
-```text
-Новичок (60 сек):  clone dup-lab → bootstrap → открыть в Cursor
-Оператор Radar:    START_HERE.md в dup-market-radar (по-русски)
-Техлид:            архитектура ↓ → pin order ↓ → honesty ↓
-```
+</div>
 
 ---
 
-## Start here (automatic wiring)
+## Flagship Systems
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-protocol">
+        <img src="assets/card-dup-protocol.png" alt="dup-protocol — Hybrid Rust+Python L1 Industrial Pin" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-presenter">
+        <img src="assets/card-dup-presenter.png" alt="dup-presenter — Offline-First Presentation & Cinema Studio" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-market-radar">
+        <img src="assets/card-dup-market-radar.png" alt="dup-market-radar — Spot Watchlist, Telegram & PWA" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-skill-trust-plane">
+        <img src="assets/card-dup-skill-trust-plane.png" alt="dup-skill-trust-plane — Skill Cards & Trust Control Plane" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-lab">
+        <img src="assets/card-dup-lab.png" alt="dup-lab — Single Entrypoint Bootstrap" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-policy-gate">
+        <img src="assets/card-dup-policy-gate.png" alt="dup-policy-gate — Fail-Closed Spot-Only Policy Gate" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Открыть все остальные 9 модулей экосистемы DUP Labs (именные карточки)</b></summary>
+<br />
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-protocol-experimental">
+        <img src="assets/card-dup-protocol-experimental.png" alt="dup-protocol-experimental — L1 R&D Sandbox" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-skills-eval">
+        <img src="assets/card-dup-skills-eval.png" alt="dup-skills-eval — Deterministic Static & Honesty Gate" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-evidence-graph">
+        <img src="assets/card-dup-evidence-graph.png" alt="dup-evidence-graph — Claim to Disk Pack Verification Graph" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-skill-security-scan">
+        <img src="assets/card-dup-skill-security-scan.png" alt="dup-skill-security-scan — Pre-Install Heuristics & Allowlist" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-agent-skills">
+        <img src="assets/card-dup-agent-skills.png" alt="dup-agent-skills — Tested Agent Skills Pack & radar-ops MCP" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-radar-news-mcp">
+        <img src="assets/card-dup-radar-news-mcp.png" alt="dup-radar-news-mcp — Read-Only Market Digest MCP" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-content-engine">
+        <img src="assets/card-dup-content-engine.png" alt="dup-content-engine — Script to TTS to Video Lab" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-market-ping">
+        <img src="assets/card-dup-market-ping.png" alt="dup-market-ping — Telegram Alert Layer" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/Gruver87/absolute-trading-bot-final">
+        <img src="assets/card-absolute-trading-bot-final.png" alt="absolute-trading-bot-final — Protocol Freeze Research Archive" width="50%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+---
+
+## Быстрый старт (без ключей биржи)
 
 ```bash
 git clone https://github.com/Gruver87/dup-lab.git && cd dup-lab
 make bootstrap          # Windows: .\scripts\bootstrap.ps1
-# Open dup-lab/ (or dup-lab.code-workspace) in Cursor — skills + MCP already connected
+# Откройте dup-lab/ в Cursor: skills и локальный MCP уже подключены
 ```
 
-Orchestrator: [`dup-lab`](https://github.com/Gruver87/dup-lab) — clones siblings, installs skills globally, writes `.cursor/mcp.json`, runs fixture demos.
+> **Деньги на бирже:** по умолчанию всё работает в режиме read-only / dry-run. Фьючерсы ботами этого стека **автоматически не торгуются** и жёстко отклоняются (`FUTURES_BLOCK`).
 
-## Architecture (3 layers)
+---
+
+## Архитектура экосистемы
 
 ```mermaid
 flowchart TB
-  subgraph EXEC["Layer 1 — Execution / Ops"]
+  classDef l1 fill:#0b1f3a,stroke:#38bdf8,color:#e0f2fe
+  classDef studio fill:#2a1b08,stroke:#f59e0b,color:#fef3c7
+  classDef market fill:#08261e,stroke:#10b981,color:#d1fae5
+  classDef guard fill:#2d0e1a,stroke:#f43f5e,color:#ffe4e6
+  classDef trust fill:#1e1033,stroke:#a855f7,color:#f3e8ff
+
+  subgraph L1["Hybrid L1 Blockchain (Separate Evidence)"]
+    PROTO["dup-protocol<br/>Rust + Python · RocksDB · libp2p"]
+    EXP["dup-protocol-experimental<br/>EVM · Long-Range · R&D labs"]
+  end
+
+  subgraph STUDIO["Media & Presentation"]
+    PRES["dup-presenter<br/>Interactive Studio · 3D GLB · Cinema"]
+    CONT["dup-content-engine<br/>script → TTS → video (lab)"]
+  end
+
+  subgraph MARKET["Market Ops (Spot-Only)"]
     RADAR["dup-market-radar<br/>spot watchlist · ops API · PWA"]
-    BOT["absolute-trading-bot-final<br/>research bot · protocol freeze"]
-    NEWS["dup-radar-news-mcp<br/>read-only digests"]
-    SKILLS["dup-agent-skills<br/>Agent Skills pack"]
-    MEDIA["dup-content-engine<br/>script → TTS → video (lab)"]
+    PING["dup-market-ping<br/>Telegram alert layer"]
+    NEWS["dup-radar-news-mcp<br/>read-only digests MCP"]
+    BOT["absolute-trading-bot-final<br/>protocol freeze · entries OFF"]
   end
 
-  subgraph GUARD["Layer 2 — Agent Guardrails"]
-    POLICY["dup-policy-gate<br/>spot-only · FUTURES_BLOCK · audit"]
+  subgraph GUARD["Agent Guardrails"]
+    POLICY["dup-policy-gate<br/>FUTURES_BLOCK · caps · audit"]
     SEC["dup-skill-security-scan<br/>heuristics · allowlist"]
-    MCPOPS["radar-ops MCP<br/>inside dup-agent-skills"]
   end
 
-  subgraph TRUST["Layer 3 — Trust & Verification"]
-    EVAL["dup-skills-eval<br/>static · honesty"]
+  subgraph TRUST["Trust & Verification"]
+    LAB["dup-lab<br/>workspace bootstrap"]
+    SKILLS["dup-agent-skills<br/>skills pack · radar-ops MCP"]
+    EVAL["dup-skills-eval<br/>static · honesty gate"]
     GRAPH["dup-evidence-graph<br/>claim ↔ pack map"]
-    PLANE["dup-skill-trust-plane<br/>Skill Cards · control plane"]
+    PLANE["dup-skill-trust-plane<br/>Skill Cards · trust API"]
   end
 
-  SKILLS --> SEC
-  SKILLS --> EVAL
-  SEC --> PLANE
-  EVAL --> PLANE
+  LAB --> SKILLS
+  SKILLS --> SEC --> PLANE
+  SKILLS --> EVAL --> PLANE
   POLICY --> PLANE
   RADAR --> GRAPH
   BOT --> GRAPH
   SKILLS --> GRAPH
   RADAR --> NEWS
-  RADAR --> MCPOPS
+  RADAR --> PING
   POLICY -.->|"intent check"| RADAR
+
+  class PROTO,EXP l1
+  class PRES,CONT studio
+  class RADAR,PING,NEWS,BOT market
+  class POLICY,SEC guard
+  class LAB,SKILLS,EVAL,GRAPH,PLANE trust
 ```
 
-**Crypto / Market Radar is the first combat stand** — Trust & Guardrails are **generic** patterns for high-stakes Agent Skills / MCP (fintech, DevOps, regulated ops).
+---
 
-## Pin these (recommended order)
+## Живой статус CI
 
-| # | Repo | Why pin |
-|---|------|---------|
-| 1 | [`dup-lab`](https://github.com/Gruver87/dup-lab) | **Start here** — one-command bootstrap |
-| 2 | [`dup-skill-trust-plane`](https://github.com/Gruver87/dup-skill-trust-plane) | Control plane — Skill Cards, self-host API |
-| 3 | [`dup-skills-eval`](https://github.com/Gruver87/dup-skills-eval) | Deterministic eval + E2E dashboard |
-| 4 | [`dup-agent-skills`](https://github.com/Gruver87/dup-agent-skills) | Production skills pack under test |
-| 5 | [`dup-policy-gate`](https://github.com/Gruver87/dup-policy-gate) | Spot-only policy before any order |
-| 6 | [`dup-market-radar`](https://github.com/Gruver87/dup-market-radar) | Live ops stand people actually open |
+| Слой | Репозиторий | CI | Роль |
+|---|---|---|---|
+| L1 Pin | [`dup-protocol`](https://github.com/Gruver87/dup-protocol) | [![Blockchain Tests](https://github.com/Gruver87/dup-protocol/actions/workflows/test.yml/badge.svg?branch=master)](https://github.com/Gruver87/dup-protocol/actions/workflows/test.yml) | Industrial Rust+Python L1 pin |
+| L1 R&D | [`dup-protocol-experimental`](https://github.com/Gruver87/dup-protocol-experimental) | [![Experimental R&D](https://github.com/Gruver87/dup-protocol-experimental/actions/workflows/experimental-rd.yml/badge.svg?branch=main)](https://github.com/Gruver87/dup-protocol-experimental/actions/workflows/experimental-rd.yml) | R&D sandbox (EVM, Long-Range, libp2p) |
+| Studio | [`dup-presenter`](https://github.com/Gruver87/dup-presenter) | [![CI](https://github.com/Gruver87/dup-presenter/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Gruver87/dup-presenter/actions/workflows/ci.yml) | Presentation & cinema studio |
+| Market Ops | [`dup-market-radar`](https://github.com/Gruver87/dup-market-radar) | [![ci](https://github.com/Gruver87/dup-market-radar/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Gruver87/dup-market-radar/actions/workflows/ci.yml) | Spot watchlist, Telegram & PWA |
+| Trust | [`dup-skill-trust-plane`](https://github.com/Gruver87/dup-skill-trust-plane) | [![ci](https://github.com/Gruver87/dup-skill-trust-plane/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Gruver87/dup-skill-trust-plane/actions/workflows/ci.yml) | Skill Cards & trust control plane |
+| Entry | [`dup-lab`](https://github.com/Gruver87/dup-lab) | [![CI](https://github.com/Gruver87/dup-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Gruver87/dup-lab/actions/workflows/ci.yml) | Single-command bootstrap |
+| Guardrails | [`dup-policy-gate`](https://github.com/Gruver87/dup-policy-gate) | [![ci](https://github.com/Gruver87/dup-policy-gate/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Gruver87/dup-policy-gate/actions/workflows/ci.yml) | Spot-only gate & `FUTURES_BLOCK` |
+| Trust | [`dup-skills-eval`](https://github.com/Gruver87/dup-skills-eval) | [![ci](https://github.com/Gruver87/dup-skills-eval/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Gruver87/dup-skills-eval/actions/workflows/ci.yml) | Deterministic static & honesty eval |
+| Verification | [`dup-evidence-graph`](https://github.com/Gruver87/dup-evidence-graph) | [![ci](https://github.com/Gruver87/dup-evidence-graph/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Gruver87/dup-evidence-graph/actions/workflows/ci.yml) | Claim ↔ sealed pack graph |
+| Security | [`dup-skill-security-scan`](https://github.com/Gruver87/dup-skill-security-scan) | [![ci](https://github.com/Gruver87/dup-skill-security-scan/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Gruver87/dup-skill-security-scan/actions/workflows/ci.yml) | Pre-install skill scanner |
+| Execution | [`dup-agent-skills`](https://github.com/Gruver87/dup-agent-skills) | [![ci](https://github.com/Gruver87/dup-agent-skills/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Gruver87/dup-agent-skills/actions/workflows/ci.yml) | Market-ops skills + `radar-ops` MCP |
+| Intelligence | [`dup-radar-news-mcp`](https://github.com/Gruver87/dup-radar-news-mcp) | [![ci](https://github.com/Gruver87/dup-radar-news-mcp/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Gruver87/dup-radar-news-mcp/actions/workflows/ci.yml) | Read-only digest MCP |
+| Media Lab | [`dup-content-engine`](https://github.com/Gruver87/dup-content-engine) | [![ci](https://github.com/Gruver87/dup-content-engine/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Gruver87/dup-content-engine/actions/workflows/ci.yml) | Script → TTS → video lab |
+| Research | [`absolute-trading-bot-final`](https://github.com/Gruver87/absolute-trading-bot-final) | [![CI](https://github.com/Gruver87/absolute-trading-bot-final/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Gruver87/absolute-trading-bot-final/actions/workflows/ci.yml) | Protocol freeze (entries OFF) |
+| Alerts | [`dup-market-ping`](https://github.com/Gruver87/dup-market-ping) | — | Telegram layer over Radar |
 
-> Pin in GitHub UI: Profile → Customize your pins → select the six above.
+---
 
-## One-command demos (no exchange keys)
+<a id="honesty"></a>
+## Честность и границы
 
-```bash
-git clone https://github.com/Gruver87/dup-skill-trust-plane.git && cd dup-skill-trust-plane
-python -m pip install -e ".[dev]" && make demo   # Windows: .\scripts\demo.ps1
+- **Ops-ready ≠ 48h soak PASS.** Заявление о 48h soak допустимо только при наличии запечатанного пака на диске (`approx_48h_claim_ok` + `hard_fails=0`).
+- **CI зелёный ≠ готово рисковать деньгами.**
+- **Фьючерсы в Radar и policy gate всегда отклоняются** (`FUTURES_BLOCK`).
+- **Доказательства L1-mesh ≠ паки Market Radar** — границы между продуктами не смешиваются.
+- **MEASUREMENT v1** в `absolute-trading-bot-final` остановлен (no-edge); `SPOT_ENTRIES` выключены.
 
-git clone https://github.com/Gruver87/dup-skills-eval.git && cd dup-skills-eval
-python -m pip install -e ".[dev]" && make demo
+---
 
-git clone https://github.com/Gruver87/dup-evidence-graph.git && cd dup-evidence-graph
-python -m pip install -e ".[dev]" && make demo
-
-git clone https://github.com/Gruver87/dup-radar-news-mcp.git && cd dup-radar-news-mcp
-python -m pip install -e ".[dev]" && make demo
-```
-
-## Repository map (полный)
-
-| Layer | Repository | Role | Beginner doc |
-|-------|------------|------|--------------|
-| Entry | [dup-lab](https://github.com/Gruver87/dup-lab) | Bootstrap skills + MCP | README |
-| Trust | [dup-skill-trust-plane](https://github.com/Gruver87/dup-skill-trust-plane) | Skill Cards / MCP listing ([M8ven](https://m8ven.ai/mcp/gruver87/dup-skill-trust-plane) = publisher verify, not paid audit) | [START_HERE](https://github.com/Gruver87/dup-skill-trust-plane/blob/main/docs/START_HERE.md) |
-| Trust | [dup-skills-eval](https://github.com/Gruver87/dup-skills-eval) | Static / honesty gate | README |
-| Trust | [dup-evidence-graph](https://github.com/Gruver87/dup-evidence-graph) | Can product X claim soak/ops_ready? | README |
-| Guard | [dup-skill-security-scan](https://github.com/Gruver87/dup-skill-security-scan) | Install allowlist + heuristics | README |
-| Guard | [dup-policy-gate](https://github.com/Gruver87/dup-policy-gate) | FUTURES_BLOCK · size caps | README |
-| Exec | [dup-agent-skills](https://github.com/Gruver87/dup-agent-skills) | Market-ops Agent Skills + read-only MCP | README |
-| Exec | [dup-market-radar](https://github.com/Gruver87/dup-market-radar) | Spot watchlist / Telegram / PWA / opt-in auto | [START_HERE](https://github.com/Gruver87/dup-market-radar/blob/main/docs/START_HERE.md) |
-| Exec | [dup-radar-news-mcp](https://github.com/Gruver87/dup-radar-news-mcp) | Digest / funding MCP (read-only) | README |
-| Exec | [absolute-trading-bot-final](https://github.com/Gruver87/absolute-trading-bot-final) | Spot research · **entries OFF** | [START_HERE](https://github.com/Gruver87/absolute-trading-bot-final/blob/main/docs/START_HERE.md) |
-| Media | [dup-content-engine](https://github.com/Gruver87/dup-content-engine) | Script → TTS → short video (lab) | README |
-| L1 | [dup-protocol](https://github.com/Gruver87/dup-protocol) | Industrial L1 pin (separate evidence) | README |
-| L1 | [dup-protocol-experimental](https://github.com/Gruver87/dup-protocol-experimental) | R&D sandbox | README |
-| L1 | [dup-protocol-v2](https://github.com/Gruver87/dup-protocol-v2) | Merge polygon / next-gen experiments | README |
-
-### Older / separate trees (не путать с текущим стеком)
-
-| Repo | Honest status |
-|------|----------------|
-| [absolute-blockchain-ultimate](https://github.com/Gruver87/absolute-blockchain-ultimate) / [absolute-blockchain](https://github.com/Gruver87/absolute-blockchain) | Legacy Absolute_* names — canonical L1 public pin is **`dup-protocol`** |
-| [absolute-futures-bot](https://github.com/Gruver87/absolute-futures-bot) | Futures leverage bot — **out of scope** for DUP Radar auto; do not treat as current product |
-| [trading-terminal](https://github.com/Gruver87/trading-terminal) | Older terminal UI — not the Market Radar stack |
-
-## Honesty
-
-- **Ops-ready ≠ 48h soak PASS** — soak only with sealed pack (`approx_48h_claim_ok` + `hard_fails=0`).
-- **CI green ≠ ready to risk money.**
-- **Futures auto always refused** in Radar / policy gate (`FUTURES_BLOCK`).
-- **L1 mesh evidence ≠ Market Radar packs** — skill `l1-boundary`.
-- Bot MEASUREMENT v1: **stopped** (no-edge); research branches are not an unlock.
-
-## Contact
+<div align="center">
 
 **Uladzimir Dabranski** · DUP Labs · [github.com/Gruver87](https://github.com/Gruver87)
+
+</div>
