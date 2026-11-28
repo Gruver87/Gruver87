@@ -1,3 +1,5 @@
+**English** · [Русский](README.ru.md)
+
 <div align="center">
 
 <a href="https://github.com/Gruver87">
@@ -59,7 +61,7 @@
 </table>
 
 <details>
-<summary><b>Открыть все остальные 9 модулей экосистемы DUP Labs (именные карточки)</b></summary>
+<summary><b>Show all other 9 DUP Labs ecosystem modules (module cards)</b></summary>
 <br />
 
 <table>
@@ -124,19 +126,19 @@
 
 ---
 
-## Быстрый старт (без ключей биржи)
+## Quick Start (no exchange keys required)
 
 ```bash
 git clone https://github.com/Gruver87/dup-lab.git && cd dup-lab
 make bootstrap          # Windows: .\scripts\bootstrap.ps1
-# Откройте dup-lab/ в Cursor: skills и локальный MCP уже подключены
+# Open dup-lab/ in Cursor: skills and local MCP are already wired
 ```
 
-> **Деньги на бирже:** по умолчанию всё работает в режиме read-only / dry-run. Фьючерсы ботами этого стека **автоматически не торгуются** и жёстко отклоняются (`FUTURES_BLOCK`).
+> **Exchange funds:** everything runs read-only / dry-run by default. Futures auto-trading is **never executed** by this stack and is hard-refused (`FUTURES_BLOCK`).
 
 ---
 
-## Архитектура экосистемы
+## Ecosystem Architecture
 
 ```mermaid
 flowchart TB
@@ -196,9 +198,9 @@ flowchart TB
 
 ---
 
-## Живой статус CI
+## Live CI Status
 
-| Слой | Репозиторий | CI | Роль |
+| Layer | Repository | CI | Role |
 |---|---|---|---|
 | L1 Pin | [`dup-protocol`](https://github.com/Gruver87/dup-protocol) | [![Blockchain Tests](https://github.com/Gruver87/dup-protocol/actions/workflows/test.yml/badge.svg?branch=master)](https://github.com/Gruver87/dup-protocol/actions/workflows/test.yml) | Industrial Rust+Python L1 pin |
 | L1 R&D | [`dup-protocol-experimental`](https://github.com/Gruver87/dup-protocol-experimental) | [![Experimental R&D](https://github.com/Gruver87/dup-protocol-experimental/actions/workflows/experimental-rd.yml/badge.svg?branch=main)](https://github.com/Gruver87/dup-protocol-experimental/actions/workflows/experimental-rd.yml) | R&D sandbox (EVM, Long-Range, libp2p) |
@@ -219,13 +221,13 @@ flowchart TB
 ---
 
 <a id="honesty"></a>
-## Честность и границы
+## Honesty & Boundaries
 
-- **Ops-ready ≠ 48h soak PASS.** Заявление о 48h soak допустимо только при наличии запечатанного пака на диске (`approx_48h_claim_ok` + `hard_fails=0`).
-- **CI зелёный ≠ готово рисковать деньгами.**
-- **Фьючерсы в Radar и policy gate всегда отклоняются** (`FUTURES_BLOCK`).
-- **Доказательства L1-mesh ≠ паки Market Radar** — границы между продуктами не смешиваются.
-- **MEASUREMENT v1** в `absolute-trading-bot-final` остановлен (no-edge); `SPOT_ENTRIES` выключены.
+- **Ops-ready ≠ 48h soak PASS.** A 48h soak claim is only valid with a sealed evidence pack on disk (`approx_48h_claim_ok` + `hard_fails=0`).
+- **Green CI ≠ ready to risk real capital.**
+- **Futures in Radar and policy gate are always refused** (`FUTURES_BLOCK`).
+- **L1 mesh evidence ≠ Market Radar packs** — product boundaries are never mixed.
+- **MEASUREMENT v1** in `absolute-trading-bot-final` is stopped (no-edge); `SPOT_ENTRIES` are OFF.
 
 ---
 
