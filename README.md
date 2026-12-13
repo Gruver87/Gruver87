@@ -61,7 +61,7 @@
 </table>
 
 <details>
-<summary><b>Show all other 9 DUP Labs ecosystem modules (module cards)</b></summary>
+<summary><b>Show all other 13 DUP Labs ecosystem modules (module cards)</b></summary>
 <br />
 
 <table>
@@ -110,6 +110,30 @@
     <td width="50%">
       <a href="https://github.com/Gruver87/dup-market-ping">
         <img src="assets/card-dup-market-ping.png" alt="dup-market-ping — Telegram Alert Layer" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-proofpack">
+        <img src="assets/card-dup-proofpack.png" alt="dup-proofpack — Cryptographic Seal & Residual Attack Surface" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-faultline">
+        <img src="assets/card-dup-faultline.png" alt="dup-faultline — Honesty Seismograph MCP" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-blackbox">
+        <img src="assets/card-dup-blackbox.png" alt="dup-blackbox — Local MCP Flight Recorder" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-agent-roomba">
+        <img src="assets/card-dup-agent-roomba.png" alt="dup-agent-roomba — Universal Local Cleaner for AI Disk Junk" width="100%" />
       </a>
     </td>
   </tr>
