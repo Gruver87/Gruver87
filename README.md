@@ -68,7 +68,7 @@ pip install dup-chronoforge dup-agent-roomba dup-presenter dup-blackbox dup-proo
 
 ## Cinema (Presenter) — click thumb → MP4
 
-Trailer ≠ PASS / ≠ soak. Engine: [`dup-presenter`](https://github.com/Gruver87/dup-presenter).
+Engine: [`dup-presenter`](https://github.com/Gruver87/dup-presenter).
 
 <table>
   <tr>
@@ -199,7 +199,7 @@ Trailer ≠ PASS / ≠ soak. Engine: [`dup-presenter`](https://github.com/Gruver
 
 ---
 
-`dup-protocol` is an R&D archive (not a public mainnet). Market Radar money path is fail-closed; futures auto never. CI green ≠ soak / PASS.
+`dup-protocol` is an R&D archive (not a public mainnet). Market Radar money path is fail-closed; futures auto never.
 
 <div align="center">
 

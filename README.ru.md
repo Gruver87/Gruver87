@@ -68,7 +68,7 @@ pip install dup-chronoforge dup-agent-roomba dup-presenter dup-blackbox dup-proo
 
 ## Cinema (Presenter) — клик по превью → MP4
 
-Трейлер ≠ PASS / ≠ soak. Движок: [`dup-presenter`](https://github.com/Gruver87/dup-presenter).
+Движок: [`dup-presenter`](https://github.com/Gruver87/dup-presenter).
 
 <table>
   <tr>
@@ -199,7 +199,7 @@ pip install dup-chronoforge dup-agent-roomba dup-presenter dup-blackbox dup-proo
 
 ---
 
-`dup-protocol` — R&D-архив (не публичный mainnet). У Market Radar денежный контур fail-closed; futures auto never. CI green ≠ soak / PASS.
+`dup-protocol` — R&D-архив (не публичный mainnet). У Market Radar денежный контур fail-closed; futures auto never.
 
 <div align="center">
 
