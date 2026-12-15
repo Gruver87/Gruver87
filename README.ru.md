@@ -42,8 +42,6 @@ pip install dup-chronoforge dup-agent-roomba dup-presenter
 pip install dup-blackbox dup-proofpack dup-faultline
 ```
 
-Бутстрап воркспейса: [`dup-lab`](https://github.com/Gruver87/dup-lab).
-
 ---
 
 ## R&D & Systems Archive
@@ -51,8 +49,10 @@ pip install dup-blackbox dup-proofpack dup-faultline
 | Repo | Статус |
 |------|--------|
 | [`dup-protocol`](https://github.com/Gruver87/dup-protocol) | R&D archive — industrial L1 pin (Python + Rust). Not a public mainnet |
-| [`dup-protocol-experimental`](https://github.com/Gruver87/dup-protocol-experimental) | R&D archive — labs / STRICT soaks. Not a listed asset |
-| [`dup-market-radar`](https://github.com/Gruver87/dup-market-radar) | R&D archive — spot watchlist / Telegram / PWA |
+| [`dup-protocol-experimental`](https://github.com/Gruver87/dup-protocol-experimental) | GitHub Archived — labs / STRICT soaks. Not a listed asset |
+| [`dup-market-radar`](https://github.com/Gruver87/dup-market-radar) | Spot watchlist / Telegram / PWA (денежный контур — fail-closed; не флагманский pitch) |
+
+Другие archived (только чтение на GitHub): `dup-lab`, `dup-content-engine`, `dup-evidence-graph`, `dup-skills-eval`, `dup-skill-trust-plane`, `dup-market-ping`, `absolute-trading-bot-final`.
 
 ---
 
