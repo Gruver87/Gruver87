@@ -8,19 +8,19 @@
 
 **Uladzimir Dabranski** · Systems & AI Tooling Engineer (Python · Rust)
 
-*Инструменты детерминированного тестирования AI-агентов, локальной инфраструктуры и генерации 3D-видео*
+*Deterministic AI-agent tooling, local infrastructure, and 3D video generation — fail-closed by design*
 
 </div>
 
 ---
 
-## Главные продукты
+## Flagship products
 
-| Repo | Зачем |
-|------|--------|
-| [`dup-chronoforge`](https://github.com/Gruver87/dup-chronoforge) | Поймай и воспроизведи плавающий баг агента по одному сиду |
-| [`dup-agent-roomba`](https://github.com/Gruver87/dup-agent-roomba) | Очистка диска от кэша локальных AI/dev-инструментов |
-| [`dup-presenter`](https://github.com/Gruver87/dup-presenter) | JSON/Markdown → TTS, 3D-слайды Remotion, −16 LUFS |
+| Repo | Why |
+|------|-----|
+| [`dup-chronoforge`](https://github.com/Gruver87/dup-chronoforge) | Catch and replay a flaky agent bug from a single seed |
+| [`dup-agent-roomba`](https://github.com/Gruver87/dup-agent-roomba) | Clean local AI/dev tool caches off disk |
+| [`dup-presenter`](https://github.com/Gruver87/dup-presenter) | JSON/Markdown → TTS, Remotion 3D slides, −16 LUFS |
 
 ```bash
 pip install dup-chronoforge dup-agent-roomba dup-presenter
@@ -28,15 +28,17 @@ pip install dup-chronoforge dup-agent-roomba dup-presenter
 
 ---
 
-## Agent Reliability & Security
+## Agent reliability & security
 
-| Repo | Зачем |
-|------|--------|
-| [`dup-blackbox`](https://github.com/Gruver87/dup-blackbox) | Flight recorder MCP-сессий (hash-цепь, seal, pack) |
-| [`dup-proofpack`](https://github.com/Gruver87/dup-proofpack) | Seal артефактов + явные границы проверки |
-| [`dup-faultline`](https://github.com/Gruver87/dup-faultline) | Инъекция сбоев для проверки отказоустойчивости MCP |
-| [`dup-policy-gate`](https://github.com/Gruver87/dup-policy-gate) | Fail-closed фильтр intents / лимитов риска |
-| [`dup-skill-security-scan`](https://github.com/Gruver87/dup-skill-security-scan) | Allowlist + checksums перед установкой Agent Skills |
+| Repo | Why |
+|------|-----|
+| [`dup-blackbox`](https://github.com/Gruver87/dup-blackbox) | Flight recorder for MCP sessions (hash-chain, seal, pack) |
+| [`dup-proofpack`](https://github.com/Gruver87/dup-proofpack) | Artifact seal + explicit verification bounds |
+| [`dup-faultline`](https://github.com/Gruver87/dup-faultline) | Fault injection to probe MCP fail-closed behavior |
+| [`dup-policy-gate`](https://github.com/Gruver87/dup-policy-gate) | Fail-closed intent / risk filter (install from git) |
+| [`dup-skill-security-scan`](https://github.com/Gruver87/dup-skill-security-scan) | Allowlist + checksums before installing Agent Skills |
+| [`dup-agent-skills`](https://github.com/Gruver87/dup-agent-skills) | Cursor skills for market-ops honesty (no futures auto) |
+| [`dup-radar-news-mcp`](https://github.com/Gruver87/dup-radar-news-mcp) | Read-only digest MCP for Market Radar |
 
 ```bash
 pip install dup-blackbox dup-proofpack dup-faultline
@@ -44,15 +46,24 @@ pip install dup-blackbox dup-proofpack dup-faultline
 
 ---
 
-## R&D & Systems Archive
+## Market ops (active — not a flagship pitch)
 
-| Repo | Статус |
+| Repo | Status |
 |------|--------|
-| [`dup-protocol`](https://github.com/Gruver87/dup-protocol) | R&D archive — industrial L1 pin (Python + Rust). Not a public mainnet |
-| [`dup-protocol-experimental`](https://github.com/Gruver87/dup-protocol-experimental) | GitHub Archived — labs / STRICT soaks. Not a listed asset |
-| [`dup-market-radar`](https://github.com/Gruver87/dup-market-radar) | Spot watchlist / Telegram / PWA (money path — fail-closed; not a flagship pitch) |
+| [`dup-market-radar`](https://github.com/Gruver87/dup-market-radar) | Spot watchlist / Telegram / PWA. Money path is fail-closed. Not a flagship marketing claim. Active repo (not GitHub Archived). |
 
-Other archived research trees (read-only on GitHub): `dup-lab`, `dup-content-engine`, `dup-evidence-graph`, `dup-skills-eval`, `dup-skill-trust-plane`, `dup-market-ping`, `absolute-trading-bot-final`.
+---
+
+## R&D & systems archive
+
+| Repo | Status |
+|------|--------|
+| [`dup-protocol`](https://github.com/Gruver87/dup-protocol) | R&D L1 pin (Python + Rust). Active git tree; **not** a public mainnet. Conceptual archive — not GitHub Archived. |
+| [`dup-protocol-experimental`](https://github.com/Gruver87/dup-protocol-experimental) | **GitHub Archived** — lab / STRICT soaks. Not a listed asset. |
+
+Other **GitHub Archived** research trees (read-only): `dup-lab`, `dup-content-engine`, `dup-evidence-graph`, `dup-skills-eval`, `dup-skill-trust-plane`, `dup-market-ping`, `absolute-trading-bot-final`.
+
+CI green ≠ soak / PASS.
 
 ---
 

@@ -8,7 +8,7 @@
 
 **Uladzimir Dabranski** · Systems & AI Tooling Engineer (Python · Rust)
 
-*Инструменты детерминированного тестирования AI-агентов, локальной инфраструктуры и генерации 3D-видео*
+*Инструменты детерминированного тестирования AI-агентов, локальной инфраструктуры и генерации 3D-видео — fail-closed by design*
 
 </div>
 
@@ -28,15 +28,17 @@ pip install dup-chronoforge dup-agent-roomba dup-presenter
 
 ---
 
-## Agent Reliability & Security
+## Надёжность и безопасность агентов
 
 | Repo | Зачем |
 |------|--------|
 | [`dup-blackbox`](https://github.com/Gruver87/dup-blackbox) | Flight recorder MCP-сессий (hash-цепь, seal, pack) |
 | [`dup-proofpack`](https://github.com/Gruver87/dup-proofpack) | Seal артефактов + явные границы проверки |
 | [`dup-faultline`](https://github.com/Gruver87/dup-faultline) | Инъекция сбоев для проверки отказоустойчивости MCP |
-| [`dup-policy-gate`](https://github.com/Gruver87/dup-policy-gate) | Fail-closed фильтр intents / лимитов риска |
+| [`dup-policy-gate`](https://github.com/Gruver87/dup-policy-gate) | Fail-closed фильтр intents / лимитов риска (установка из git) |
 | [`dup-skill-security-scan`](https://github.com/Gruver87/dup-skill-security-scan) | Allowlist + checksums перед установкой Agent Skills |
+| [`dup-agent-skills`](https://github.com/Gruver87/dup-agent-skills) | Cursor skills для market-ops без futures auto |
+| [`dup-radar-news-mcp`](https://github.com/Gruver87/dup-radar-news-mcp) | Read-only digest MCP для Market Radar |
 
 ```bash
 pip install dup-blackbox dup-proofpack dup-faultline
@@ -44,15 +46,24 @@ pip install dup-blackbox dup-proofpack dup-faultline
 
 ---
 
-## R&D & Systems Archive
+## Market ops (активный — не флагманский pitch)
 
 | Repo | Статус |
 |------|--------|
-| [`dup-protocol`](https://github.com/Gruver87/dup-protocol) | R&D archive — industrial L1 pin (Python + Rust). Not a public mainnet |
-| [`dup-protocol-experimental`](https://github.com/Gruver87/dup-protocol-experimental) | GitHub Archived — labs / STRICT soaks. Not a listed asset |
-| [`dup-market-radar`](https://github.com/Gruver87/dup-market-radar) | Spot watchlist / Telegram / PWA (денежный контур — fail-closed; не флагманский pitch) |
+| [`dup-market-radar`](https://github.com/Gruver87/dup-market-radar) | Spot watchlist / Telegram / PWA. Денежный контур — fail-closed. Не флагманский marketing claim. Репо **активное** (не GitHub Archived). |
 
-Другие archived (только чтение на GitHub): `dup-lab`, `dup-content-engine`, `dup-evidence-graph`, `dup-skills-eval`, `dup-skill-trust-plane`, `dup-market-ping`, `absolute-trading-bot-final`.
+---
+
+## Архив НИОКР и систем
+
+| Repo | Статус |
+|------|--------|
+| [`dup-protocol`](https://github.com/Gruver87/dup-protocol) | R&D pin L1 (Python + Rust). Живое git-дерево; **не** публичный mainnet. Архив по смыслу — не GitHub Archived. |
+| [`dup-protocol-experimental`](https://github.com/Gruver87/dup-protocol-experimental) | **GitHub Archived** — labs / STRICT soaks. Не listed asset. |
+
+Другие **GitHub Archived** (только чтение): `dup-lab`, `dup-content-engine`, `dup-evidence-graph`, `dup-skills-eval`, `dup-skill-trust-plane`, `dup-market-ping`, `absolute-trading-bot-final`.
+
+CI green ≠ soak / PASS.
 
 ---
 
