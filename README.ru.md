@@ -19,43 +19,48 @@
 <table>
   <tr>
     <td width="50%">
+      <a href="https://github.com/Gruver87/dup-chronoforge">
+        <img src="assets/card-dup-chronoforge.png" alt="dup-chronoforge — Deterministic Agent Simulator" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
       <a href="https://github.com/Gruver87/dup-presenter">
         <img src="assets/card-dup-presenter.png" alt="dup-presenter — Offline-First Presentation & Cinema Studio" width="100%" />
       </a>
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <a href="https://github.com/Gruver87/dup-agent-roomba">
         <img src="assets/card-dup-agent-roomba.png" alt="dup-agent-roomba — Universal Local Cleaner for AI Disk Junk" width="100%" />
       </a>
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <a href="https://github.com/Gruver87/dup-proofpack">
         <img src="assets/card-dup-proofpack.png" alt="dup-proofpack — Cryptographic Seal & Integrity Verification" width="100%" />
       </a>
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <a href="https://github.com/Gruver87/dup-blackbox">
         <img src="assets/card-dup-blackbox.png" alt="dup-blackbox — Local MCP Flight Recorder" width="100%" />
       </a>
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <a href="https://github.com/Gruver87/dup-faultline">
         <img src="assets/card-dup-faultline.png" alt="dup-faultline — Fault Injection & Chaos Testing" width="100%" />
       </a>
     </td>
-    <td width="50%">
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
       <a href="https://github.com/Gruver87/dup-market-radar">
-        <img src="assets/card-dup-market-radar.png" alt="dup-market-radar — Spot Watchlist, Telegram & PWA" width="100%" />
+        <img src="assets/card-dup-market-radar.png" alt="dup-market-radar — Spot Watchlist, Telegram & PWA" width="50%" />
       </a>
     </td>
   </tr>
 </table>
-
-**Ещё флагман (текстом):** [`dup-chronoforge`](https://github.com/Gruver87/dup-chronoforge) — поймай и воспроизведи плавающий баг агента по одному сиду.
 
 ```bash
 pip install dup-chronoforge dup-agent-roomba dup-presenter dup-blackbox dup-proofpack dup-faultline
