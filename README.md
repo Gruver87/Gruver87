@@ -14,58 +14,144 @@
 
 ---
 
-## Flagship products
+## Products — click a card
 
-| Repo | Why |
-|------|-----|
-| [`dup-chronoforge`](https://github.com/Gruver87/dup-chronoforge) | Catch and replay a flaky agent bug from a single seed |
-| [`dup-agent-roomba`](https://github.com/Gruver87/dup-agent-roomba) | Clean local AI/dev tool caches off disk |
-| [`dup-presenter`](https://github.com/Gruver87/dup-presenter) | JSON/Markdown → TTS, Remotion 3D slides, −16 LUFS |
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-presenter">
+        <img src="assets/card-dup-presenter.png" alt="dup-presenter — Offline-First Presentation & Cinema Studio" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-agent-roomba">
+        <img src="assets/card-dup-agent-roomba.png" alt="dup-agent-roomba — Universal Local Cleaner for AI Disk Junk" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-proofpack">
+        <img src="assets/card-dup-proofpack.png" alt="dup-proofpack — Cryptographic Seal & Integrity Verification" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-blackbox">
+        <img src="assets/card-dup-blackbox.png" alt="dup-blackbox — Local MCP Flight Recorder" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-faultline">
+        <img src="assets/card-dup-faultline.png" alt="dup-faultline — Fault Injection & Chaos Testing" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-market-radar">
+        <img src="assets/card-dup-market-radar.png" alt="dup-market-radar — Spot Watchlist, Telegram & PWA" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+**Also flagship (text):** [`dup-chronoforge`](https://github.com/Gruver87/dup-chronoforge) — catch and replay a flaky agent bug from a single seed.
 
 ```bash
-pip install dup-chronoforge dup-agent-roomba dup-presenter
+pip install dup-chronoforge dup-agent-roomba dup-presenter dup-blackbox dup-proofpack dup-faultline
 ```
 
+<details>
+<summary><b>More DUP Labs modules</b></summary>
+<br />
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-protocol">
+        <img src="assets/card-dup-protocol.png" alt="dup-protocol — Hybrid Rust+Python L1 R&D Archive" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-protocol-experimental">
+        <img src="assets/card-dup-protocol-experimental.png" alt="dup-protocol-experimental — L1 R&D Sandbox (Archived)" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-policy-gate">
+        <img src="assets/card-dup-policy-gate.png" alt="dup-policy-gate — Fail-Closed Intent Policy Gate" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-skill-security-scan">
+        <img src="assets/card-dup-skill-security-scan.png" alt="dup-skill-security-scan — Pre-Install Heuristics & Allowlist" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-agent-skills">
+        <img src="assets/card-dup-agent-skills.png" alt="dup-agent-skills — Agent Skills Pack & radar-ops MCP" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-radar-news-mcp">
+        <img src="assets/card-dup-radar-news-mcp.png" alt="dup-radar-news-mcp — Read-Only Market Digest MCP" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-lab">
+        <img src="assets/card-dup-lab.png" alt="dup-lab — Single Entrypoint Bootstrap (Archived)" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-content-engine">
+        <img src="assets/card-dup-content-engine.png" alt="dup-content-engine — Script to TTS to Video Lab (Archived)" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-evidence-graph">
+        <img src="assets/card-dup-evidence-graph.png" alt="dup-evidence-graph — Claim to Disk Pack Graph (Archived)" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-skills-eval">
+        <img src="assets/card-dup-skills-eval.png" alt="dup-skills-eval — Deterministic Static Gate (Archived)" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-skill-trust-plane">
+        <img src="assets/card-dup-skill-trust-plane.png" alt="dup-skill-trust-plane — Skill Trust Control Plane (Archived)" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-market-ping">
+        <img src="assets/card-dup-market-ping.png" alt="dup-market-ping — Telegram Alert Layer (Archived)" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/Gruver87/absolute-trading-bot-final">
+        <img src="assets/card-absolute-trading-bot-final.png" alt="absolute-trading-bot-final — Protocol Freeze Research Archive" width="50%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 ---
 
-## Agent reliability & security
-
-| Repo | Why |
-|------|-----|
-| [`dup-blackbox`](https://github.com/Gruver87/dup-blackbox) | Flight recorder for MCP sessions (hash-chain, seal, pack) |
-| [`dup-proofpack`](https://github.com/Gruver87/dup-proofpack) | Artifact seal + explicit verification bounds |
-| [`dup-faultline`](https://github.com/Gruver87/dup-faultline) | Fault injection to probe MCP fail-closed behavior |
-| [`dup-policy-gate`](https://github.com/Gruver87/dup-policy-gate) | Fail-closed intent / risk filter (install from git) |
-| [`dup-skill-security-scan`](https://github.com/Gruver87/dup-skill-security-scan) | Allowlist + checksums before installing Agent Skills |
-| [`dup-agent-skills`](https://github.com/Gruver87/dup-agent-skills) | Cursor skills for market-ops honesty (no futures auto) |
-| [`dup-radar-news-mcp`](https://github.com/Gruver87/dup-radar-news-mcp) | Read-only digest MCP for Market Radar |
-
-```bash
-pip install dup-blackbox dup-proofpack dup-faultline
-```
-
----
-
-## Market ops (active — not a flagship pitch)
-
-| Repo | Status |
-|------|--------|
-| [`dup-market-radar`](https://github.com/Gruver87/dup-market-radar) | Spot watchlist / Telegram / PWA. Money path is fail-closed. Not a flagship marketing claim. Active repo (not GitHub Archived). |
-
----
-
-## R&D & systems archive
-
-| Repo | Status |
-|------|--------|
-| [`dup-protocol`](https://github.com/Gruver87/dup-protocol) | R&D L1 pin (Python + Rust). Active git tree; **not** a public mainnet. Conceptual archive — not GitHub Archived. |
-| [`dup-protocol-experimental`](https://github.com/Gruver87/dup-protocol-experimental) | **GitHub Archived** — lab / STRICT soaks. Not a listed asset. |
-
-Other **GitHub Archived** research trees (read-only): `dup-lab`, `dup-content-engine`, `dup-evidence-graph`, `dup-skills-eval`, `dup-skill-trust-plane`, `dup-market-ping`, `absolute-trading-bot-final`.
-
-CI green ≠ soak / PASS.
-
----
+`dup-protocol` is an R&D archive (not a public mainnet). Market Radar money path is fail-closed; futures auto never. CI green ≠ soak / PASS.
 
 <div align="center">
 
