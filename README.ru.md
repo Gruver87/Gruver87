@@ -66,6 +66,49 @@
 pip install dup-chronoforge dup-agent-roomba dup-presenter dup-blackbox dup-proofpack dup-faultline
 ```
 
+## Cinema (Presenter) — клик по превью → MP4
+
+Трейлер ≠ PASS / ≠ soak. Движок: [`dup-presenter`](https://github.com/Gruver87/dup-presenter).
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Gruver87/dup-presenter/releases/download/media-dup-labs-universe-director-cut/dup-labs-universe-director-cut.mp4">
+        <img src="https://raw.githubusercontent.com/Gruver87/dup-presenter/main/docs/media/dup-labs-universe-ru-thumb.jpg" alt="DUP Labs Universe RU" width="100%" />
+      </a>
+      <br />Universe Director's Cut
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Gruver87/dup-presenter/releases/download/media-dup-protocol-cosmos/dup-protocol-cosmos.mp4">
+        <img src="https://raw.githubusercontent.com/Gruver87/dup-presenter/main/docs/media/dup-protocol-cosmos-ru-thumb.jpg" alt="DUP Protocol Cosmos RU" width="100%" />
+      </a>
+      <br />Protocol Cosmos
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Gruver87/dup-presenter/releases/download/media-dup-proofpack-cinema/dup-proofpack-cinema-en.mp4">
+        <img src="https://raw.githubusercontent.com/Gruver87/dup-presenter/main/docs/media/dup-proofpack-cinema-en-thumb.jpg" alt="ProofPack cinema EN" width="100%" />
+      </a>
+      <br />ProofPack
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Gruver87/dup-presenter/releases/download/media-dup-blackbox-cinema/dup-blackbox-cinema-en.mp4">
+        <img src="https://raw.githubusercontent.com/Gruver87/dup-presenter/main/docs/media/dup-blackbox-cinema-en-thumb.jpg" alt="BlackBox cinema EN" width="100%" />
+      </a>
+      <br />BlackBox
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/Gruver87/dup-presenter/releases/download/media-dup-agent-roomba-cinema/dup-agent-roomba-cinema-en.mp4">
+        <img src="https://raw.githubusercontent.com/Gruver87/dup-presenter/main/docs/media/dup-agent-roomba-cinema-en-thumb.jpg" alt="Agent Roomba cinema EN" width="50%" />
+      </a>
+      <br />Agent Roomba
+    </td>
+  </tr>
+</table>
+
 <details>
 <summary><b>Остальные модули DUP Labs</b></summary>
 <br />
