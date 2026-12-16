@@ -54,16 +54,21 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center">
+    <td width="50%">
       <a href="https://github.com/Gruver87/dup-market-radar">
-        <img src="assets/card-dup-market-radar.png" alt="dup-market-radar — Spot Watchlist, Telegram & PWA" width="50%" />
+        <img src="assets/card-dup-market-radar.png" alt="dup-market-radar — Spot Watchlist, Telegram & PWA" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Gruver87/dup-forkcast">
+        <img src="assets/card-dup-forkcast.png" alt="dup-forkcast — Competing design futures by morphometry" width="100%" />
       </a>
     </td>
   </tr>
 </table>
 
 ```bash
-pip install dup-chronoforge dup-agent-roomba dup-presenter dup-blackbox dup-proofpack dup-faultline
+pip install dup-chronoforge dup-agent-roomba dup-presenter dup-blackbox dup-proofpack dup-faultline dup-forkcast
 ```
 
 ## Cinema (Presenter) — клик по превью → MP4
